@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Premium Ultrabook",
+    "if": [
+      "budget_high",
+      "portable",
+      "long_battery",
+      "high_intensity"
+    ],
+    "then": "recommend:premium_ultrabook",
+    "priority": 5
+  },
+
+  {
+    "name": "Macbook",
+    "if": [
+      "budget_high",
+      "portable",
+      "long_battery",
+      "convenient_features",
+      "touchscreen",
+      "high_intensity"
+    ],
+    "then": "recommend:macbook",
+    "priority": 5
+  },
+
+  {
+    "name": "Premium Gaming Laptop",
+    "if": [
+      "budget_high",
+      "good_for_gaming",
+      "high_intensity"
+    ],
+    "then": "recommend:premium_gaming_laptop",
+    "priority": 5
+  },
+
+  {
+    "name": "Budget Gaming Laptop",
+    "if": [
+      "budget_low",
+      "good_for_gaming",
+      "high_intensity"
+    ],
+    "then": "recommend:budget_gaming_laptop",
+    "priority": 5
+  },
+
+  {
+    "name": "Windows Laptop for Work",
+    "if": [
+      "budget_high",
+      "light",
+      "long_battery",
+      "convenient_features",
+      "high_intensity"
+    ],
+    "then": "recommend:windows_laptop",
+    "priority": 5
+  },
+
+  {
+    "name": "Google Chromebook",
+    "if": [
+      "budget_low",
+      "long_battery",
+      "convenient_features",
+      "high_intensity"
+    ],
+    "then": "recommend:google_chromebook",
+    "priority": 5
+  },
+
+  {
+    "name": "Tablet",
+    "if": [
+      "budget_low",
+      "portable",
+      "light",
+      "touchscreen",
+      "low_intensity",
+      "convenient_features"
+
+    ],
+    "then": "recommend:tablet",
+    "priority": 5
+  },
+
+  {
+    "name": "Drawing Tablet",
+    "if": [
+      "budget_low",
+      "portable",
+      "light",
+      "touchscreen",
+      "low_intensity",
+      "drawing_capabilities"
+
+    ],
+    "then": "recommend:drawing_tablet",
+    "priority": 5
+  
+  },
+
+  {
+    "name": "Lenovo Thinkpad",
+    "if": [
+      "budget_low",
+      "portable",
+      "light",
+      "high_intensity",
+      "long_battery"
+
+    ],
+    "then": "recommend:lenovo_thinkpad",
+    "priority": 5
+  }
+
+
+
+
+]
